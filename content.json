@@ -1,0 +1,368 @@
+{
+  "contact": {
+    "whatsapp": "94741393130",
+    "phoneDisplay": "+94 74 139 3130",
+    "email": "lunastay100@gmail.com",
+    "instagram": "https://www.instagram.com/lunastaynegombo/",
+    "facebook": "https://www.facebook.com/profile.php?id=61596326007173",
+    "address": "480/1, Colombo Road, 2nd Kurana, Negombo",
+    "mapsQuery": "480/1 Colombo Road, Kurana, Negombo, Sri Lanka",
+    "checkIn": "Any time",
+    "checkOut": "24 hours after check-in"
+  },
+  "texts": {
+    "heroLead": "Five calm, air-conditioned rooms on the third floor, twenty minutes from the airport. Check in any time, day or night — your stay runs a full 24 hours. Book straight with us on WhatsApp.",
+    "about1": "Luna Stay sits on the third floor of a new building on Colombo Road in Kurana, Negombo. You arrive at a marble-and-walnut front desk, walk a long bright corridor lined with timber-framed windows, and close the door on a cool, quiet room.",
+    "about2": "Because you can check in at any hour and keep your room for a full 24 hours, it suits travellers landing at or leaving from Bandaranaike International Airport — and anyone who wants a clean, calm base near Negombo's beach, fort and fish market.",
+    "notice": ""
+  },
+  "prices": {
+    "currency": "$",
+    "room": 20,
+    "lkrRate": 330,
+    "showLkr": true,
+    "longStayNights": 7,
+    "longStayOff": 0,
+    "sampleRates": false
+  },
+  "extras": {
+    "pickup": {
+      "label": "Airport pickup",
+      "price": 12,
+      "unit": "one way",
+      "desc": "From Bandaranaike International Airport, up to 3 guests with luggage.",
+      "from": false
+    },
+    "breakfast": {
+      "label": "Breakfast",
+      "price": 7,
+      "unit": "per person",
+      "desc": "Cooked in our kitchen, served in the lounge or your room.",
+      "from": false
+    },
+    "lunch": {
+      "label": "Lunch on request",
+      "price": 9,
+      "unit": "per person",
+      "desc": "Let us know early in the day and we will have it ready.",
+      "from": false
+    },
+    "laundry": {
+      "label": "Laundry",
+      "price": 8,
+      "unit": "per load",
+      "desc": "Wash and fold — hand it in at the front desk.",
+      "from": false
+    }
+  },
+  "room": {
+    "name": "The Deluxe Double",
+    "intro": "All five rooms follow the same calm recipe: a low walnut double bed, crisp white linen, a floating vanity and a private bathroom with a rain shower.",
+    "guests": 2,
+    "features": [
+      {
+        "icon": "bed",
+        "title": "Double bed",
+        "text": "Low walnut frame, crisp striped linen"
+      },
+      {
+        "icon": "snow",
+        "title": "Air conditioning",
+        "text": "Quiet split unit in every room"
+      },
+      {
+        "icon": "shower",
+        "title": "Private bathroom",
+        "text": "Rain shower and hand spray, mosaic basin wall"
+      },
+      {
+        "icon": "door",
+        "title": "Glass balcony door",
+        "text": "Sliding door with louvres for light and air"
+      },
+      {
+        "icon": "cup",
+        "title": "Tea & coffee corner",
+        "text": "Kettle, cups and bottled water"
+      },
+      {
+        "icon": "mirror",
+        "title": "Floating vanity",
+        "text": "Large mirror, drawers and a reading light"
+      },
+      {
+        "icon": "wifi",
+        "title": "Free Wi-Fi",
+        "text": "In your room and the lounge"
+      },
+      {
+        "icon": "shield",
+        "title": "Secure floor",
+        "text": "Keyed doors and CCTV along the corridor"
+      }
+    ],
+    "photos": [
+      {
+        "src": "img/room-angle.webp",
+        "caption": "Bedroom, with the balcony door and towel stand",
+        "tall": false
+      },
+      {
+        "src": "img/room-bed.webp",
+        "caption": "Low walnut bed with fresh white linen",
+        "tall": false
+      },
+      {
+        "src": "img/room-balcony.webp",
+        "caption": "Sliding glass door with louvred shutters",
+        "tall": false
+      },
+      {
+        "src": "img/bath-basin.webp",
+        "caption": "Private bathroom with a mosaic-tiled basin wall",
+        "tall": true
+      },
+      {
+        "src": "img/room-vanity.webp",
+        "caption": "Floating vanity, tea corner and air conditioning",
+        "tall": false
+      },
+      {
+        "src": "img/bath-shower.webp",
+        "caption": "Rain shower with hand spray",
+        "tall": true
+      },
+      {
+        "src": "img/room-door.webp",
+        "caption": "Entrance, light switches and tea & coffee",
+        "tall": false
+      }
+    ]
+  },
+  "services": [
+    {
+      "icon": "plane",
+      "title": "Airport pickup",
+      "text": "We meet you at arrivals at Bandaranaike International Airport, day or night. Just send your flight number.",
+      "priceFrom": "pickup"
+    },
+    {
+      "icon": "cup",
+      "title": "Breakfast",
+      "text": "Cooked fresh in the kitchen at the back and served in the lounge or your room.",
+      "priceFrom": "breakfast"
+    },
+    {
+      "icon": "plate",
+      "title": "Lunch on request",
+      "text": "Let us know early in the day and lunch will be ready when you are.",
+      "priceFrom": "lunch"
+    },
+    {
+      "icon": "bell",
+      "title": "Room service",
+      "text": "Meals and drinks brought to your door — ask at the front desk.",
+      "priceFrom": ""
+    },
+    {
+      "icon": "wash",
+      "title": "Laundry",
+      "text": "Hand in your bag at the front desk; we wash and fold.",
+      "priceFrom": "laundry"
+    },
+    {
+      "icon": "bag",
+      "title": "Bring your own food",
+      "text": "Takeaway from town is welcome — eat in the sunlit dining lounge.",
+      "priceFrom": ""
+    },
+    {
+      "icon": "wifi",
+      "title": "Free Wi-Fi",
+      "text": "Free Wi-Fi in every room and the lounge.",
+      "priceFrom": ""
+    },
+    {
+      "icon": "car",
+      "title": "Parking",
+      "text": "Parking is available for guests arriving by car.",
+      "priceFrom": ""
+    }
+  ],
+  "plans": [
+    {
+      "name": "Room only",
+      "sub": "Just the room",
+      "kind": "room",
+      "highlight": false,
+      "points": [
+        "Up to 2 guests",
+        "Free Wi-Fi and air conditioning",
+        "Private bathroom with rain shower",
+        "Stay 24 hours from check-in"
+      ]
+    },
+    {
+      "name": "Bed & breakfast",
+      "sub": "Breakfast included",
+      "kind": "bb",
+      "highlight": true,
+      "points": [
+        "Everything in Room only",
+        "Breakfast for two",
+        "Served in the lounge or your room",
+        "Lunch can be added any day"
+      ]
+    },
+    {
+      "name": "Fly-in stay",
+      "sub": "Airport pickup included",
+      "kind": "fly",
+      "highlight": false,
+      "points": [
+        "Pickup at the airport, day or night",
+        "Check in the moment you arrive",
+        "Breakfast for two",
+        "Stay 24 hours from check-in"
+      ]
+    }
+  ],
+  "distances": [
+    {
+      "place": "Bandaranaike International Airport",
+      "time": "~20 min"
+    },
+    {
+      "place": "Negombo beach",
+      "time": "~15 min"
+    },
+    {
+      "place": "Negombo Fort",
+      "time": "~10 min"
+    },
+    {
+      "place": "Negombo fish market",
+      "time": "~10 min"
+    }
+  ],
+  "gallery": [
+    {
+      "src": "img/reception.webp",
+      "cat": "Spaces",
+      "caption": "The front desk and stairwell"
+    },
+    {
+      "src": "img/room-bed.webp",
+      "cat": "Rooms",
+      "caption": "Deluxe Double"
+    },
+    {
+      "src": "img/corridor-long.webp",
+      "cat": "Spaces",
+      "caption": "The third-floor corridor"
+    },
+    {
+      "src": "img/lounge-table.webp",
+      "cat": "Dining",
+      "caption": "A table in the afternoon sun"
+    },
+    {
+      "src": "img/bath-basin.webp",
+      "cat": "Bathrooms",
+      "caption": "Mosaic basin wall"
+    },
+    {
+      "src": "img/logo-wall.webp",
+      "cat": "Spaces",
+      "caption": "The moon sign"
+    },
+    {
+      "src": "img/room-angle.webp",
+      "cat": "Rooms",
+      "caption": "Room with balcony door"
+    },
+    {
+      "src": "img/lounge-low.webp",
+      "cat": "Dining",
+      "caption": "The double-height dining lounge"
+    },
+    {
+      "src": "img/corridor-lounge.webp",
+      "cat": "Spaces",
+      "caption": "Corridor opening to the lounge"
+    },
+    {
+      "src": "img/bath-shower.webp",
+      "cat": "Bathrooms",
+      "caption": "Rain shower"
+    },
+    {
+      "src": "img/room-balcony.webp",
+      "cat": "Rooms",
+      "caption": "Balcony door with louvres"
+    },
+    {
+      "src": "img/corridor-side.webp",
+      "cat": "Spaces",
+      "caption": "Timber-framed windows"
+    },
+    {
+      "src": "img/bath-side.webp",
+      "cat": "Bathrooms",
+      "caption": "Wall-hung basin"
+    },
+    {
+      "src": "img/room-vanity.webp",
+      "cat": "Rooms",
+      "caption": "Vanity and tea corner"
+    },
+    {
+      "src": "img/door-301.webp",
+      "cat": "Rooms",
+      "caption": "Room 301"
+    },
+    {
+      "src": "img/corridor-dusk.webp",
+      "cat": "Spaces",
+      "caption": "The corridor at dusk"
+    }
+  ],
+  "faq": [
+    {
+      "q": "When can I check in and check out?",
+      "a": "Any time, day or night. Your room is yours for a full 24 hours from the moment you check in — land at 3 am, leave at 3 am the next day."
+    },
+    {
+      "q": "How can I pay?",
+      "a": "Cash, card or bank transfer."
+    },
+    {
+      "q": "Is there Wi-Fi and parking?",
+      "a": "Yes. Wi-Fi is free, and parking is available."
+    },
+    {
+      "q": "Is there a lift?",
+      "a": "No — the guesthouse is on the third floor and reached by stairs only. If you have heavy luggage or find stairs hard, let us know before you arrive."
+    },
+    {
+      "q": "Can we bring food from outside?",
+      "a": "Yes. Bring takeaway or groceries and eat in the dining lounge at the end of the corridor."
+    },
+    {
+      "q": "How do I order breakfast or lunch?",
+      "a": "Tell the front desk or message us on WhatsApp — the earlier the better, ideally the night before for breakfast and in the morning for lunch."
+    },
+    {
+      "q": "How does airport pickup work?",
+      "a": "Send your flight number and landing time with your booking. Our driver meets you at arrivals and brings you straight to Luna Stay."
+    },
+    {
+      "q": "Is my room booked once I send the WhatsApp message?",
+      "a": "Not yet — the message is a request. We reply to confirm the room and the final price before anything is fixed."
+    }
+  ],
+  "design": {
+    "palette": "brand",
+    "showSwitch": false
+  }
+}
