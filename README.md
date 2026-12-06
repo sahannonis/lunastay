@@ -5,7 +5,6 @@
 | `index.html`, `styles.css`, `app.js` | The main website |
 | `content.json` | All text, prices and photo lists, edited from the admin page |
 | `admin.html`, `admin.js` | The admin page (open `/admin.html` on the live site) |
-| `tour.html`, `tour/` | The 3D walkthrough of the third floor |
 | `img/` | Photos (`name.webp` large, `name-s.webp` small) |
 
 ## Put it online (free)

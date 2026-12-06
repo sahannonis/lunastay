@@ -128,7 +128,7 @@ const f = (p, label, t = "text", o = {}) => {
   else input = `<input id="${id}" type="${t === "num" ? "number" : t}" ${t === "num" ? `data-t="num" step="${o.step || "any"}" min="0" inputmode="decimal"` : ""} data-p="${p}" value="${esc(v)}" ${o.list ? `list="${o.list}"` : ""} ${o.ph ? `placeholder="${esc(o.ph)}"` : ""}>`;
   return `<label class="f" for="${id}"><span><b>${label}</b></span>${input}${hint}</label>`;
 };
-const ICONS = [["bed","Bed"],["snow","Air conditioning"],["shower","Shower"],["door","Door"],["cup","Cup"],["mirror","Mirror"],["towel","Towel"],["shield","Shield"],["plane","Plane"],["plate","Plate"],["bell","Bell"],["wash","Washing"],["bag","Bag"],["wifi","Wi-Fi"],["car","Car"],["star","Star"]];
+const ICONS = [["bed","Bed"],["snow","Air conditioning"],["shower","Shower"],["door","Door"],["cup","Cup"],["mirror","Mirror"],["towel","Towel"],["shield","Shield"],["plane","Plane"],["plate","Plate"],["bell","Bell"],["wash","Washing"],["bag","Bag"],["wifi","Wi-Fi"],["car","Car"],["clean","Cleaning"],["star","Star"]];
 const itemHead = (list, i, n, title) => `<div class="item-head"><b>${esc(title)}</b>
   <button class="btn btn-sm" data-act="up" data-l="${list}" data-i="${i}" ${i === 0 ? "disabled" : ""} aria-label="Move up">↑</button>
   <button class="btn btn-sm" data-act="down" data-l="${list}" data-i="${i}" ${i === n - 1 ? "disabled" : ""} aria-label="Move down">↓</button>

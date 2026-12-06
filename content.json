@@ -5,14 +5,14 @@
     "email": "lunastay100@gmail.com",
     "instagram": "https://www.instagram.com/lunastaynegombo/",
     "facebook": "https://www.facebook.com/profile.php?id=61596326007173",
-    "address": "480/1, Colombo Road, 2nd Kurana, Negombo",
-    "mapsQuery": "480/1 Colombo Road, Kurana, Negombo, Sri Lanka",
+    "address": "2nd, 480/1 Colombo - Puttalam Rd, Negombo 11500",
+    "mapsQuery": "Luna Stay, 2nd, 480/1 Colombo - Puttalam Rd, Negombo 11500",
     "checkIn": "Any time",
     "checkOut": "24 hours after check-in"
   },
   "texts": {
-    "heroLead": "Five calm, air-conditioned rooms on the third floor, twenty minutes from the airport. Check in any time, day or night — your stay runs a full 24 hours. Book straight with us on WhatsApp.",
-    "about1": "Luna Stay sits on the third floor of a new building on Colombo Road in Kurana, Negombo. You arrive at a marble-and-walnut front desk, walk a long bright corridor lined with timber-framed windows, and close the door on a cool, quiet room.",
+    "heroLead": "Nine calm, air-conditioned rooms, fifteen minutes from the airport. Check in any time, day or night — your stay runs a full 24 hours. Book straight with us on WhatsApp.",
+    "about1": "Luna Stay sits in a new building on the Colombo–Puttalam Road in Negombo. You arrive at a marble-and-walnut front desk, walk a long bright corridor lined with timber-framed windows, and close the door on a cool, quiet room.",
     "about2": "Because you can check in at any hour and keep your room for a full 24 hours, it suits travellers landing at or leaving from Bandaranaike International Airport — and anyone who wants a clean, calm base near Negombo's beach, fort and fish market.",
     "notice": ""
   },
@@ -37,7 +37,7 @@
       "label": "Breakfast",
       "price": 7,
       "unit": "per person",
-      "desc": "Cooked in our kitchen, served in the lounge or your room.",
+      "desc": "Cooked in our kitchen, served in the dining lounge.",
       "from": false
     },
     "lunch": {
@@ -57,7 +57,7 @@
   },
   "room": {
     "name": "The Deluxe Double",
-    "intro": "All five rooms follow the same calm recipe: a low walnut double bed, crisp white linen, a floating vanity and a private bathroom with a rain shower.",
+    "intro": "All nine rooms follow the same calm recipe: a low walnut double bed, crisp white linen, a floating vanity and a private bathroom with a rain shower.",
     "guests": 2,
     "features": [
       {
@@ -97,7 +97,7 @@
       },
       {
         "icon": "shield",
-        "title": "Secure floor",
+        "title": "Safe and secure",
         "text": "Keyed doors and CCTV along the corridor"
       }
     ],
@@ -105,11 +105,6 @@
       {
         "src": "img/room-angle.webp",
         "caption": "Bedroom, with the balcony door and towel stand",
-        "tall": false
-      },
-      {
-        "src": "img/room-bed.webp",
-        "caption": "Low walnut bed with fresh white linen",
         "tall": false
       },
       {
@@ -149,7 +144,7 @@
     {
       "icon": "cup",
       "title": "Breakfast",
-      "text": "Cooked fresh in the kitchen at the back and served in the lounge or your room.",
+      "text": "Cooked fresh in the kitchen at the back and served in the dining lounge.",
       "priceFrom": "breakfast"
     },
     {
@@ -159,9 +154,9 @@
       "priceFrom": "lunch"
     },
     {
-      "icon": "bell",
-      "title": "Room service",
-      "text": "Meals and drinks brought to your door — ask at the front desk.",
+      "icon": "clean",
+      "title": "Room cleaning",
+      "text": "We keep your room clean and fresh during your stay — just ask the front desk.",
       "priceFrom": ""
     },
     {
@@ -210,7 +205,7 @@
       "points": [
         "Everything in Room only",
         "Breakfast for two",
-        "Served in the lounge or your room",
+        "Served in the dining lounge",
         "Lunch can be added any day"
       ]
     },
@@ -230,7 +225,7 @@
   "distances": [
     {
       "place": "Bandaranaike International Airport",
-      "time": "~20 min"
+      "time": "~15 min"
     },
     {
       "place": "Negombo beach",
@@ -252,14 +247,9 @@
       "caption": "The front desk and stairwell"
     },
     {
-      "src": "img/room-bed.webp",
-      "cat": "Rooms",
-      "caption": "Deluxe Double"
-    },
-    {
       "src": "img/corridor-long.webp",
       "cat": "Spaces",
-      "caption": "The third-floor corridor"
+      "caption": "The corridor"
     },
     {
       "src": "img/lounge-table.webp",
@@ -342,7 +332,7 @@
     },
     {
       "q": "Is there a lift?",
-      "a": "No — the guesthouse is on the third floor and reached by stairs only. If you have heavy luggage or find stairs hard, let us know before you arrive."
+      "a": "No — the guesthouse is reached by stairs only. If you have heavy luggage or find stairs hard, let us know before you arrive."
     },
     {
       "q": "Can we bring food from outside?",
