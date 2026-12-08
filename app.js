@@ -170,6 +170,15 @@ document.addEventListener("keydown", e => {
   if (e.key === "Escape") lbClose(); if (e.key === "ArrowRight") lbStep(1); if (e.key === "ArrowLeft") lbStep(-1);
 });
 
+/* eat nearby */
+const safeLink = u => /^https:\/\//.test(String(u || "")) ? esc(u) : "";
+$("#eat").innerHTML = (C.nearby || []).map(p => `<article class="e-card rv">
+  <div class="e-top"><div class="e-ic">${ic(/caf/i.test(p.kind) ? "cup" : "plate")}</div><div><div class="e-kind">${esc(p.kind)}</div><div class="e-time">${esc(p.time)}</div></div></div>
+  <h3>${esc(p.name)}</h3><p>${esc(p.text)}</p>
+  ${safeLink(p.link) ? `<a href="${safeLink(p.link)}" rel="noopener">Open in Google Maps</a>` : ""}
+</article>`).join("");
+$("#nearby").hidden = !(C.nearby || []).length;
+
 /* location */
 $("#dist").innerHTML = C.distances.map(d => `<li><span>${esc(d.place)}</span><b>${esc(d.time)}</b></li>`).join("");
 $("#addr").textContent = K.address;

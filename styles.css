@@ -182,6 +182,22 @@ p{margin:0 0 1em}
 .steps li::before{content:counter(s);position:absolute;left:0;top:12px;width:30px;height:30px;border-radius:50%;border:1px solid var(--moon);color:var(--moon);display:grid;place-items:center;font:500 16px var(--serif)}
 .steps b{color:#fff;font-weight:500}
 
+/* eat nearby */
+.eat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.e-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:6px;transition:transform .3s,box-shadow .3s}
+.e-card:hover{transform:translateY(-3px);box-shadow:0 24px 40px -28px rgba(var(--shade-rgb),.5)}
+.e-top{display:flex;align-items:center;gap:12px;margin-bottom:6px}
+.e-ic{width:42px;height:42px;border-radius:50%;background:var(--wal);color:var(--moon);display:grid;place-items:center;flex:none}
+.e-ic svg{width:22px;height:22px}
+.e-kind{font-size:13px;font-weight:500;color:var(--moon-d)}
+.e-time{font-size:14px;color:var(--soft);white-space:nowrap}
+.e-card h3{font-size:23px;margin:0}
+.e-card p{font-size:15px;color:var(--soft);margin:0;flex:1}
+.e-card a{margin-top:12px;align-self:flex-start;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);text-decoration:none;font-weight:500;font-size:14.5px}
+.e-card a:hover{border-color:var(--moon-d);color:var(--moon-d)}
+@media(max-width:860px){.eat{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.eat{grid-template-columns:minmax(0,1fr)}}
+
 /* gallery */
 .chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
 .chip{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--ink);font:500 15px var(--sans);cursor:pointer}

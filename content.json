@@ -354,5 +354,49 @@
   "design": {
     "palette": "brand",
     "showSwitch": false
-  }
+  },
+  "nearby": [
+    {
+      "name": "Barista Kurana",
+      "kind": "Café",
+      "text": "Coffee, tea, sandwiches and cakes, just along the main road.",
+      "time": "~5 min walk",
+      "link": "https://www.google.com/maps/search/?api=1&query=Barista%20Kurana&query_place_id=ChIJ-Sluz8nv4joRK16INaFBRU0"
+    },
+    {
+      "name": "Aero Lagoon",
+      "kind": "Restaurant",
+      "text": "Seafood and Sri Lankan dishes beside Negombo lagoon.",
+      "time": "~5 min walk",
+      "link": "https://www.google.com/maps/search/?api=1&query=Aero%20Lagoon&query_place_id=ChIJv1zNKv7v4joRgNVV_VFnad8"
+    },
+    {
+      "name": "Barna’s family restaurant",
+      "kind": "Restaurant",
+      "text": "A family restaurant on the Colombo–Puttalam Road.",
+      "time": "~5 min walk",
+      "link": "https://www.google.com/maps/search/?api=1&query=Barna%E2%80%99s%20family%20restaurant&query_place_id=ChIJ0W4OHbTv4joReGH6wBSWOiA"
+    },
+    {
+      "name": "Legacy Cafe & Restaurant",
+      "kind": "Café & restaurant",
+      "text": "A sit-down café and restaurant for breakfast, lunch or dinner.",
+      "time": "~7 min walk",
+      "link": "https://www.google.com/maps/search/?api=1&query=Legacy%20Cafe%20%26%20Restaurant&query_place_id=ChIJi9mLV2T74joRvwLhqeBYcTQ"
+    },
+    {
+      "name": "Kolapatha Elite Restaurant by Zaza",
+      "kind": "Sri Lankan",
+      "text": "Local Sri Lankan meals — rice and curry, roti and more.",
+      "time": "~10 min walk",
+      "link": "https://www.google.com/maps/search/?api=1&query=Kolapatha%20Elite%20Restaurant%20by%20Zaza&query_place_id=ChIJpzuwJcLv4joRhtS2jc0780w"
+    },
+    {
+      "name": "CoffeeLab by Grandeeza",
+      "kind": "Café",
+      "text": "Coffee shop with fresh bakes, a short tuk-tuk ride towards the airport.",
+      "time": "~5 min by tuk-tuk",
+      "link": "https://www.google.com/maps/search/?api=1&query=CoffeeLab%20by%20Grandeeza&query_place_id=ChIJN4iETGjv4joR_Eh-6vEK2pE"
+    }
+  ]
 }

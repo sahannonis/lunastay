@@ -111,6 +111,7 @@ async function open() {
   try { C = demo ? await loadLocal() : await loadRemote().catch(loadLocal); }
   catch (ex) { toast("Could not load the site content: " + ex.message, true); return; }
   C.design = C.design || { palette: "brand", showSwitch: false };
+  C.nearby = C.nearby || [];
   saved = JSON.stringify(C);
   $("#demoNote").hidden = !demo;
   show("#app"); drawTabs(); draw();
@@ -194,6 +195,10 @@ const TABS = {
     ${list("plans", { title: it => it.name || "New plan",
       body: p => `<div class="grid3">${f(p + ".name", "Plan name")}${f(p + ".sub", "Small line")}${f(p + ".kind", "Price", "select", { options: [["room", "Room rate"], ["bb", "Room + breakfast for two"], ["fly", "Room + breakfast for two + airport pickup"], ["long", "Long stay rate"]] })}</div>
         ${f(p + ".points", "What is included (one per line)", "lines")}${f(p + ".highlight", "Highlight this plan", "check")}` }, "Add a plan", { name: "", sub: "", kind: "room", highlight: false, points: [] })}</div>`],
+  nearby: ["Eat nearby", () => `<div class="card"><p class="small">Cafés and restaurants close to Luna Stay. Paste a Google Maps link for each place (Share → Copy link).</p>
+    ${list("nearby", { title: it => it.name || "New place",
+      body: p => `<div class="grid3">${f(p + ".name", "Name")}${f(p + ".kind", "Type", "text", { ph: "Café, Restaurant, Sri Lankan…" })}${f(p + ".time", "How far", "text", { ph: "~5 min walk" })}</div>
+        ${f(p + ".text", "Short description")}${f(p + ".link", "Google Maps link", "text", { ph: "https://maps.app.goo.gl/…" })}` }, "Add a place", { name: "", kind: "Restaurant", text: "", time: "", link: "" })}</div>`],
   gallery: ["Gallery", () => {
     const cats = [...new Set(C.gallery.map(g => g.cat))];
     return `<datalist id="cats">${cats.map(c => `<option value="${esc(c)}">`).join("")}</datalist><div class="card">
