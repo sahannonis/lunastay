@@ -243,24 +243,9 @@ p{margin:0 0 1em}
 .addr{margin-top:20px;font-weight:500;color:var(--ink)!important}
 .map{position:relative;border-radius:22px;overflow:hidden;background:var(--card);border:1px solid var(--line);aspect-ratio:1}
 .map svg,.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.map-note{position:absolute;left:14px;bottom:8px;font-size:13px;color:var(--soft);margin:0}
-.m-land{fill:light-dark(#f3ede4,#2a1f19)}
-.m-sea{fill:light-dark(#bcd6d8,#17303a)}
-.m-lagoon{fill:light-dark(#c9dfdc,#1c3640)}
-.m-road{fill:none;stroke:var(--moon-d);stroke-width:9;stroke-linecap:round}
+.map-wait{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:8px;margin:0;padding:20px;text-align:center;color:var(--soft);font-size:15px}
+.map-wait a{color:var(--moon-d);font-weight:500}
 .m-road2{fill:none;stroke:light-dark(#d5c7b7,#4a3a30);stroke-width:5;stroke-linecap:round}
-.m-dash{fill:none;stroke:var(--ink);stroke-width:2;stroke-dasharray:4 7;opacity:.55}
-.m-lbl{font:500 14px var(--sans);fill:var(--soft)}
-.m-sea-t{font:italic 500 20px var(--serif);fill:light-dark(#4f7a80,#7fb3bd)}
-.m-sm{font-size:13px}
-.m-big{font:600 24px var(--serif);fill:var(--ink)}
-.m-air{fill:var(--wal)}
-.m-plane{fill:var(--moon)}
-.m-pin-c{fill:var(--moon)}
-.m-pin-mk{color:var(--on-wal)}
-.m-dot{fill:var(--moon-d)}
-.m-pulse{fill:var(--moon);opacity:.35;transform-origin:center;transform-box:fill-box;animation:pulse 2.4s infinite}
-@keyframes pulse{0%{transform:scale(.5);opacity:.55}100%{transform:scale(1.4);opacity:0}}
 
 /* booking */
 .book-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(30px,5vw,80px);align-items:start}

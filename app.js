@@ -124,8 +124,9 @@ let carT; car.addEventListener("scroll", () => { clearTimeout(carT); carT = setT
 $("#carCount").textContent = `1 / ${figs.length}`;
 
 /* services */
-const priceTag = key => { const e = X[key]; return e ? `${e.from ? "from " : ""}${both(e.price)} ${e.unit}` : ""; };
-$("#svc").innerHTML = C.services.map(s => `<article class="s-card rv"><div class="s-ic">${ic(s.icon)}</div><h3>${esc(s.title)}</h3><p>${esc(s.text)}</p>${s.priceFrom ? `<span class="tag">${esc(priceTag(s.priceFrom))}</span>` : ""}</article>`).join("");
+const priceOf = e => e.ask ? "Priced at the desk" : `${e.from ? "from " : ""}${both(e.price)}${e.unit ? " " + e.unit : ""}`;
+const priceTag = key => X[key] ? priceOf(X[key]) : "";
+$("#svc").innerHTML = C.services.map(s => `<article class="s-card rv"><div class="s-ic">${ic(s.icon)}</div><h3>${esc(s.title)}</h3><p>${esc(s.text)}</p>${priceTag(s.priceFrom) ? `<span class="tag">${esc(priceTag(s.priceFrom))}</span>` : ""}</article>`).join("");
 
 /* rates */
 const rateOf = k => k === "bb" ? P.room + X.breakfast.price * 2 : k === "fly" ? P.room + X.breakfast.price * 2 + X.pickup.price : k === "long" ? Math.round(P.room * (1 - P.longStayOff / 100)) : P.room;
@@ -137,7 +138,7 @@ $("#plans").innerHTML = C.plans.map(p => `
     <ul>${p.points.map(x => `<li>${esc(x)}</li>`).join("")}</ul>
     <a class="btn ${p.highlight ? "btn-moon" : "btn-line"} wide" href="#book" data-kind="${esc(p.kind)}">Choose ${esc(p.name.toLowerCase())}</a>
   </article>`).join("");
-$("#extras").innerHTML = Object.values(X).map(e => `<tr><td>${esc(e.label)}</td><td>${esc(e.desc)}</td><td>${e.from ? "from " : ""}${money(e.price)} <small>${esc(e.unit)}</small>${showLkr ? `<span class="lkr">${lkr(e.price)}</span>` : ""}</td></tr>`).join("");
+$("#extras").innerHTML = Object.values(X).map(e => `<tr><td>${esc(e.label)}</td><td>${esc(e.desc)}</td><td>${e.ask ? "<small>Priced at the desk</small>" : `${e.from ? "from " : ""}${money(e.price)} <small>${esc(e.unit)}</small>${showLkr ? `<span class="lkr">${lkr(e.price)}</span>` : ""}`}</td></tr>`).join("");
 $("#rateNote").textContent = [showLkr && `Rupee prices use about Rs ${P.lkrRate} to the dollar, rounded to the nearest 100.`, P.sampleRates && "Sample rates — confirm before the site goes live."].filter(Boolean).join(" ");
 $("#rateNote").hidden = !$("#rateNote").textContent;
 
@@ -182,11 +183,10 @@ $("#nearby").hidden = !(C.nearby || []).length;
 /* location */
 $("#dist").innerHTML = C.distances.map(d => `<li><span>${esc(d.place)}</span><b>${esc(d.time)}</b></li>`).join("");
 $("#addr").textContent = K.address;
-$("#mapsLink").href = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(K.mapsQuery);
-$("#liveMap").onclick = () => {
-  $("#map").innerHTML = `<iframe title="Map showing Luna Stay" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=${encodeURIComponent(K.mapsQuery)}&z=15&output=embed"></iframe>`;
-  $("#liveMap").remove();
-};
+const mapsUrl = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(K.mapsQuery) + (K.placeId ? "&query_place_id=" + encodeURIComponent(K.placeId) : "");
+$("#mapsLink").href = mapsUrl; $("#mapsLink2").href = mapsUrl;
+const pin = K.mapLat && K.mapLng ? `${+K.mapLat},${+K.mapLng}` : K.mapsQuery;
+$("#map").insertAdjacentHTML("beforeend", `<iframe title="Map showing where Luna Stay is" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=${encodeURIComponent(pin)}&z=16&output=embed"></iframe>`);
 
 /* FAQ */
 $("#qa").innerHTML = C.faq.map(f => `<details><summary>${esc(fill(f.q))}</summary><p>${esc(fill(f.a))}</p></details>`).join("");
@@ -219,7 +219,7 @@ const today = new Date(), tmr = new Date(today); tmr.setDate(today.getDate() + 1
 $("#xPickP").textContent = both(X.pickup.price);
 $("#xBreakP").textContent = `${money(X.breakfast.price)} / person / day`;
 $("#xLunchP").textContent = `${X.lunch.from ? "from " : ""}${money(X.lunch.price)} / person`;
-$("#xLaundryP").textContent = `${money(X.laundry.price)} / load`;
+$("#xLaundryP").textContent = X.laundry.ask ? "priced at the desk" : `${money(X.laundry.price)} / load`;
 $("#xPick").addEventListener("change", e => $("#flightWrap").hidden = !e.target.checked);
 
 const syncOutMin = (inp, out) => {

@@ -163,7 +163,7 @@ const TABS = {
     ${f("prices.sampleRates", "Show the “sample rates” note under the prices", "check")}</div>
     <div class="card"><h3>Extras</h3>${Object.keys(X).map(k => `<div class="item"><div class="item-head"><b>${esc(X[k].label)}</b></div>
       <div class="grid3">${f(`extras.${k}.label`, "Name")}${f(`extras.${k}.price`, "Price", "num")}${f(`extras.${k}.unit`, "Per", "text", { ph: "per person" })}</div>
-      ${f(`extras.${k}.desc`, "Short description")}${f(`extras.${k}.from`, "Show as “from” price", "check")}</div>`).join("")}</div>`;
+      ${f(`extras.${k}.desc`, "Short description")}${f(`extras.${k}.from`, "Show as “from” price", "check")}${f(`extras.${k}.ask`, "No fixed price — show “Priced at the desk”", "check")}</div>`).join("")}</div>`;
   }],
   contact: ["Contact & location", () => `<div class="card"><h3>Contact</h3><div class="grid2">
       ${f("contact.whatsapp", "WhatsApp number (digits only)", "tel", { ph: "94771234567", hint: "Country code first, no + or spaces. Booking requests go here." })}
@@ -171,7 +171,9 @@ const TABS = {
       ${f("contact.email", "Email", "email")}
       ${f("contact.instagram", "Instagram link", "text", { ph: "https://www.instagram.com/…" })}
       ${f("contact.facebook", "Facebook link", "text", { ph: "https://www.facebook.com/…" })}
-      ${f("contact.mapsQuery", "Google Maps search or pin", "text", { hint: "Business name, or latitude,longitude like 7.2008,79.8737" })}
+      ${f("contact.mapsQuery", "Google Maps search", "text", { hint: "Name and address used by the “Open in Google Maps” button" })}
+      ${f("contact.mapLat", "Map pin latitude", "num")}
+      ${f("contact.mapLng", "Map pin longitude", "num")}
     </div>${f("contact.address", "Address line")}
     <div class="grid2" style="margin-top:14px">${f("contact.checkIn", "Check-in", "text", { ph: "Any time" })}${f("contact.checkOut", "Check-out", "text", { ph: "24 hours after check-in" })}</div></div>
     <div class="card"><h3>Travel times</h3>${list("distances", { title: d => d.place || "New place", body: p => `<div class="grid2">${f(p + ".place", "Place")}${f(p + ".time", "Time")}</div>` }, "Add a place", { place: "", time: "" })}</div>`],

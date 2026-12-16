@@ -8,7 +8,10 @@
     "address": "2nd, 480/1 Colombo - Puttalam Rd, Negombo 11500",
     "mapsQuery": "Luna Stay, 2nd, 480/1 Colombo - Puttalam Rd, Negombo 11500",
     "checkIn": "Any time",
-    "checkOut": "24 hours after check-in"
+    "checkOut": "24 hours after check-in",
+    "mapLat": 7.1954518,
+    "mapLng": 79.8558357,
+    "placeId": "ChIJ3avGeSPx4joRw_brM7xyuIE"
   },
   "texts": {
     "heroLead": "Nine calm, air-conditioned rooms, fifteen minutes from the airport. Check in any time, day or night — your stay runs a full 24 hours. Book straight with us on WhatsApp.",
@@ -18,9 +21,9 @@
   },
   "prices": {
     "currency": "$",
-    "room": 20,
+    "room": 25,
     "lkrRate": 330,
-    "showLkr": true,
+    "showLkr": false,
     "longStayNights": 7,
     "longStayOff": 0,
     "sampleRates": false
@@ -50,9 +53,10 @@
     "laundry": {
       "label": "Laundry",
       "price": 8,
-      "unit": "per load",
-      "desc": "Wash and fold — hand it in at the front desk.",
-      "from": false
+      "unit": "",
+      "desc": "Priced by the amount of clothes — hand it in at the front desk.",
+      "from": false,
+      "ask": true
     }
   },
   "room": {

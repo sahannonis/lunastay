@@ -13,7 +13,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Hotel","name":"Luna Stay","description":"A guesthouse with nine air-conditioned double rooms in Negombo, 15 minutes from Bandaranaike International Airport.",
 "address":{"@type":"PostalAddress","streetAddress":"2nd, 480/1 Colombo - Puttalam Rd","addressLocality":"Negombo","postalCode":"11500","addressCountry":"LK"},
-"telephone":"+94741393130","email":"lunastay100@gmail.com","priceRange":"USD 20 per night","checkinTime":"00:00","numberOfRooms":9,
+"telephone":"+94741393130","email":"lunastay100@gmail.com","priceRange":"USD 25 per night","geo":{"@type":"GeoCoordinates","latitude":7.1954518,"longitude":79.8558357},"checkinTime":"00:00","numberOfRooms":9,
 "amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Free Wi-Fi","value":true},{"@type":"LocationFeatureSpecification","name":"Parking","value":true},{"@type":"LocationFeatureSpecification","name":"Air conditioning","value":true},{"@type":"LocationFeatureSpecification","name":"Airport shuttle","value":true}],
 "paymentAccepted":"Cash, Credit Card, Bank transfer",
 "sameAs":["https://www.instagram.com/lunastaynegombo/","https://www.facebook.com/profile.php?id=61596326007173"]}
@@ -193,39 +193,10 @@
       <p class="addr" id="addr"></p>
       <div class="btn-row">
         <a class="btn btn-moon" id="mapsLink" href="#">Open in Google Maps</a>
-        <button class="btn btn-line" id="liveMap" type="button">Show live map</button>
       </div>
     </div>
     <div class="map" id="map">
-      <svg viewBox="0 0 520 520" role="img" aria-label="Simple map: Luna Stay on the Colombo–Puttalam Road in Kurana, beside Negombo lagoon, with the beach and fort to the north-west and the airport to the south-east">
-        <rect width="520" height="520" class="m-land"/>
-        <path class="m-sea" d="M0 0H150C138 70 160 120 142 180 126 240 150 300 132 360 118 420 140 470 128 520H0Z"/>
-        <path class="m-lagoon" d="M146 262C178 252 222 262 248 292 270 318 262 380 236 410 204 440 168 432 158 402 150 372 170 342 148 312Z"/>
-        <path class="m-road" d="M292 0C290 70 286 140 282 200 278 260 288 320 306 390 320 445 330 490 334 520"/>
-        <path class="m-road2" d="M150 170C200 176 248 190 284 196"/>
-        <text x="40" y="200" class="m-lbl m-sea-t">Indian Ocean</text>
-        <text x="166" y="146" class="m-lbl">Negombo beach</text>
-        <circle cx="166" cy="248" r="5" class="m-dot"/><text x="60" y="244" class="m-lbl">Negombo Fort</text>
-        <circle cx="160" cy="276" r="5" class="m-dot"/><text x="62" y="290" class="m-lbl">Fish market</text>
-        <text x="174" y="372" class="m-lbl">Negombo lagoon</text>
-        <text x="306" y="70" class="m-lbl" transform="rotate(87 306 70)">Colombo–Puttalam Rd</text>
-        <g transform="translate(410 430)">
-          <circle r="22" class="m-air"/>
-          <path d="M-10 2 10-6 12-2-2 4 2 12-1 12-6 6-11 7Z" class="m-plane"/>
-          <text x="-28" y="44" class="m-lbl">BIA Airport</text>
-        </g>
-        <path class="m-dash" d="M292 300C330 340 372 380 400 410"/>
-        <text x="350" y="352" class="m-lbl m-sm">~15 min</text>
-        <text x="338" y="512" class="m-lbl m-sm">to Colombo ↓</text>
-        <g class="m-pin" transform="translate(284 286)">
-          <circle r="34" class="m-pulse"/>
-          <circle r="22" class="m-pin-c"/>
-          <use href="#badge" x="-20" y="-20" width="40" height="40"/>
-        </g>
-        <text x="318" y="282" class="m-lbl m-big">Luna Stay</text>
-        <text x="318" y="300" class="m-lbl m-sm">Kurana</text>
-      </svg>
-      <p class="map-note">Illustrated map, not to scale.</p>
+      <p class="map-wait">Loading the map… <a href="#" id="mapsLink2">Open in Google Maps</a></p>
     </div>
   </div>
 </section>
